@@ -1,0 +1,8 @@
+{
+  "name": "UEFA Nations League 2026–27",
+  "description": "Interactive UEFA Nations League 2026–27 tournament analytics, standings engine, match centre, tactical hub, and knockout predictor across all 54 European national associations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
